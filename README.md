@@ -50,4 +50,4 @@ Dev channel: [t.me/s_mykhailo_dev](https://t.me/s_mykhailo_dev)
 
 ## License
 
-GPL-3.0-or-later. You can use, change and share this code, but any modified version you distribute must also be open source under the GPL. See [LICENSE](LICENSE). Not affiliated with Google or YouTube.
+All Rights Reserved. No copying, modification or redistribution without written permission. Versions up to 1.1 remain available under GPL-3.0-or-later. See [LICENSE](LICENSE). Not affiliated with Google or YouTube.
